@@ -25,5 +25,5 @@ Platform/OS: Android 4.1 API level 16
 RAM: 512MB
 
 **2.2	Tools Used**
-![](https://www.google.com/search?q=gambar&client=opera&hs=Fmq&sxsrf=AOaemvLlRHeSd20EeKzsXeKyKY6VRII2sw:1633450206846&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjo3Nia1LPzAhWHgtgFHVr7ABcQ_AUoAXoECAEQAw&biw=1496&bih=794&dpr=1.25#imgrc=oUUHDLoQ5dv4gM)
+![](https://drive.google.com/file/d/1bnIlEKV2rf0iKqhI_80_Ll0mgWs02xUG/view?usp=sharing)
 
