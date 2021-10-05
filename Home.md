@@ -1,5 +1,5 @@
-### Technical Design Document**
-###  [Incremental Game]**
+### Technical Design Document
+###  [Incremental Game]
 
 ## 1	Introduction**
 
@@ -16,7 +16,7 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 •	Upgrade resource
 •	Save/Load Data game dengan Firebase(cloud)
 
-**## 2	Technical Overview**
+## 2	Technical Overview**
 
 **2.1	Target System Requirements**
 
@@ -25,5 +25,5 @@ Platform/OS: Android 4.1 API level 16
 RAM: 512MB
 
 **2.2	Tools Used**
-![](https://drive.google.com/drive/u/0/folders/1uTITpGexJC9QKKHm536-4b3GXUVyff1y)
+![](https://www.google.com/search?q=gambar&client=opera&hs=Fmq&sxsrf=AOaemvLlRHeSd20EeKzsXeKyKY6VRII2sw:1633450206846&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjo3Nia1LPzAhWHgtgFHVr7ABcQ_AUoAXoECAEQAw&biw=1496&bih=794&dpr=1.25#imgrc=oUUHDLoQ5dv4gM)
 
