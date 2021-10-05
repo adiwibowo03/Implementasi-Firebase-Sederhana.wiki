@@ -1,7 +1,7 @@
-**### Technical Design Document**
-**###  [Incremental Game]**
+### Technical Design Document**
+###  [Incremental Game]**
 
-**## 1	Introduction**
+## 1	Introduction**
 
 Incremental Game merupakan sebuah clicker games di mana player melakukan tindakan sederhana seperti mengklik tap-area atau layar berulang kali dan memberikan reward kepada player seperti gold coin. Game ini mengimplementasikan konsep local save dan cloud save di Firebase.
 
