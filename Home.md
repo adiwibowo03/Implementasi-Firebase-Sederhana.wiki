@@ -101,7 +101,7 @@ Membuat panel baru untuk menyimpan tombol upgrade. Panel ini memiliki fungsi unt
 
 ### 4.2	Activity Diagram
 
-[Activity Diagram](https://drive.google.com/file/d/12gt2rwuQyC-KwnQUy2MWZ5YbB048I8JF/view?usp=sharing)
+![Activity Diagram](https://github.com/adiwibowo03/Implementasi-Firebase-Sederhana/blob/save/load-user-progress-(local)-(step-1)/Untitled%20Diagram.drawio%20(1).png)
 
 ## 5	Administrative Data
 
