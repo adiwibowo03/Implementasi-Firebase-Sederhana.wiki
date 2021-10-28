@@ -2,8 +2,11 @@
 #   [Incremental Game]
 
 ## Content version history
-
-[Content Version](https://drive.google.com/file/d/1Wh-sUP9nz2gJb01wuYL7aODffPddUAZB/view?usp=sharing)
+| Time            | Ver           | Author              | Changes                                                                      |
+| -------------   |:-------------:|:-------------:      |--------------------------------------------------------------------------:   |
+| 12-09-2021      | 0.0           | Adi Wibowo          | Implementasi Incremental Game                                                |
+| 30-09-2021      | 1.1           | Adi Wibowo          | Implementasi Local Save                                                      |
+| 01-09-2021      | 1.2           | Adi Wibowo          | Implementasi Cloud Save                                                      |
 
 ## 1	Introduction
 
@@ -30,7 +33,11 @@ RAM: 512MB
 
 ### 2.2	Tools Used
 
-[Tool used](https://drive.google.com/file/d/1bnIlEKV2rf0iKqhI_80_Ll0mgWs02xUG/view?usp=sharing)
+| Users           | Tool               | Use          
+| -------------   |:------------------:|:-------------:       |
+| Adi Wibowo      | Java SDK           | JDK_v17 and JRE_v17  |       
+| Adi Wibowo      | Unity              | 2018.4.36f1          |
+| Adi Wibowo      | Firebase_Unity_SDK | 8.3.0                |
 
 ### 2.3	Engines & Middleware
 
