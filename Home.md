@@ -44,14 +44,21 @@ RAM: 512MB
 Game ini dibuat menggunakan Unity2D Engine. Game ini memiliki beberapa komponen seperti button, tap area menggunakan fitur UI dan object pada unity untuk mempermudah pengerjaan.
 
 ### 2.4	File Format
+|      -          |          -         |        - 
+| -------------   |:------------------:|:-------------:       |
+| Assets          | .png               | Gambar / Icon        |       
+| Code Script     | .cs                | Script Game          |
 
-[File Format](https://drive.google.com/file/d/16bk2853RfaYs22iVmT_wHbRQwQypRQ4X/view?usp=sharing)
+
 
 ### 2.5	Technical Code
 
 **2.5.1	Technical specification**
 
-[Technical specification](https://drive.google.com/file/d/1SDfI4nQ9I-3bnTuQRdQfEzHAMgYuLZct/view?usp=sharing)
+|      -                   |          -         | 
+| -------------            |:------------------:|
+| Platform:                | Android            |       
+| Programming Language     | Mobile             |
 
 ## 3	Technical Feature
 
@@ -98,7 +105,7 @@ Membuat panel baru untuk menyimpan tombol upgrade. Panel ini memiliki fungsi unt
 
 ## 5	Administrative Data
 
-[Administrative Data](https://drive.google.com/file/d/1Ui5kAsw6qg-hQdrP_ZnNs1N8mTv4yXJq/view?usp=sharing)
+To Be Inform.....
 
 ## 6	Reusable Codes
 Dokumentasikan seluruh reusable code dalam project bila ada.
