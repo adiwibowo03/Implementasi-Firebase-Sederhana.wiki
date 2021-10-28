@@ -97,7 +97,7 @@ Membuat panel baru untuk menyimpan tombol upgrade. Panel ini memiliki fungsi unt
 
 ### 4.1	Class Diagram
 
-[Class Diagram](https://drive.google.com/file/d/1Glx2oRcsgadTe7sMmvR_eVuTOjwau0A3/view?usp=sharing)
+![Class Diagram](https://github.com/adiwibowo03/Implementasi-Firebase-Sederhana/blob/save/load-user-progress-(local)-(step-1)/class.png)
 
 ### 4.2	Activity Diagram
 
